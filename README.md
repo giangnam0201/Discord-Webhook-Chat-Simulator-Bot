@@ -1,8 +1,8 @@
-# Discord Webhook Chat Simulator Bot 🤖
+# Discord Webhook Chat Simulator Bot 
 
 A fun Discord bot that creates webhooks mimicking your server members and simulates realistic conversations between them!
 
-## Features ✨
+## Features 
 
 - **Webhook Creation**: Automatically creates webhooks for all members in your server
 - **Member Mimicking**: Each webhook uses the real member's name and avatar
@@ -32,8 +32,8 @@ In the [Discord Developer Portal](https://discord.com/developers/applications):
 1. Go to your bot application
 2. Navigate to **Bot** section
 3. Enable these **Privileged Gateway Intents**:
-   - ✅ Server Members Intent
-   - ✅ Message Content Intent
+   -  Server Members Intent
+   -  Message Content Intent
 
 ### 4. Configure Settings
 
@@ -47,9 +47,9 @@ SERVER_ID =         # Server to clone members from
 ### 5. Bot Permissions
 
 Invite your bot with these permissions:
-- ✅ Manage Webhooks
-- ✅ Send Messages
-- ✅ View Channels
+-  Manage Webhooks
+-  Send Messages
+-  View Channels
 
 **Permission Integer**: `536870912`
 
@@ -80,7 +80,7 @@ python webhook_bot.py
 3. Messages appear as if real members are chatting!
 4. Use `/stop_chat` to stop the simulation
 
-## Configuration ⚙️
+## Configuration 
 
 Edit `config.py` to customize:
 
@@ -91,7 +91,7 @@ MESSAGE_DELAY_MAX = 8  # Maximum seconds between messages
 MAX_WEBHOOKS = 10      # Max webhooks to create (Discord limit)
 ```
 
-## Messages File 📝
+## Messages File 
 
 The bot reads from `messages.txt` (177 casual messages included). You can:
 - Edit existing messages
@@ -114,7 +114,7 @@ Bob: just chilling here
 Charlie: what's everyone up to today?
 ```
 
-## Troubleshooting 🔧
+## Troubleshooting 
 
 ### "Could not find the server!"
 - Make sure `SERVER_ID` in `config.py` matches your server ID
@@ -128,24 +128,25 @@ Charlie: what's everyone up to today?
 - Run `/recreate_webhooks` to create them
 - Check if the bot has permissions in the target channel
 
-## Files 📁
+## Files 
 
 - `webhook_bot.py` - Main bot code
 - `config.py` - Configuration settings
 - `messages.txt` - Messages for simulation (177 included)
 - `.env` - Bot token (create this yourself)
 
-## Notes 📌
+## Notes 
 
 - Discord limits channels to **15 webhooks max**
 - If you have more than 15 members, the bot randomly selects 15
 - Webhooks are deleted and recreated when using `/recreate_webhooks`
 - The bot only creates webhooks for human members (bots are excluded)
 
-## Have Fun! 🎉
+## Have Fun! 
 
 Watch your server come alive with simulated conversations! Perfect for testing, demonstrations, or just having fun.
 
 ---
 
-**Made with ❤️ by giangnma0201**
+**Made with ❤️ by giangnam0201**
+
