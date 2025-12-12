@@ -10,7 +10,7 @@ A fun Discord bot that creates webhooks mimicking your server members and simula
 - **Easy Controls**: Simple slash commands to start/stop the simulation
 - **Customizable**: Adjust message delays and webhook limits in config
 
-## Setup 🛠️
+## Setup 
 
 ### 1. Install Dependencies
 
@@ -53,7 +53,7 @@ Invite your bot with these permissions:
 
 **Permission Integer**: `536870912`
 
-## Usage 📖
+## Usage 
 
 ### Running the Bot
 
@@ -149,4 +149,5 @@ Watch your server come alive with simulated conversations! Perfect for testing, 
 ---
 
 **Made with ❤️ by giangnam0201**
+
 
